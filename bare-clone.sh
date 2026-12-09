@@ -1,8 +1,8 @@
 # https://stackoverflow.com/questions/23144059/git-clone-ignoring-file
 
-git clone --no-checkout --filter=blob:none https://github.com/openitools/openitools-ipcc.git
+git clone --no-checkout --filter=blob:none https://github.com/openitools/openipcc.git
 
-cd openitools-ipcc
+cd openipcc
 
 git config core.sparseCheckoutCone false
 

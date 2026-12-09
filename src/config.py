@@ -158,7 +158,7 @@ class _Config:
 
     @classmethod
     def new_from_args(cls):
-        parser = argparse.ArgumentParser("OpeniTools-IPCC")
+        parser = argparse.ArgumentParser("OpenIPCC")
 
         parser = cls.add_arguments(parser)
 
